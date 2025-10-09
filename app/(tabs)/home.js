@@ -59,7 +59,7 @@ const styles =StyleSheet.create({
     color: '#007AFF',
     fontWeight: '600',
     marginBottom: 30,
-    textAlign: center,
+    textAlign: "center",
   },
   card: {
     backgroundColor: "#fff",
